@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import HeroCarousel from "./HeroCarousel";
+import OrderButtons from "./OrderButtons";
 
 const carouselImages = [
   "/images/hero-sushi-premium.jpg",
@@ -63,6 +64,16 @@ export default function Hero() {
           >
             Ver cardapio
           </a>
+        </motion.div>
+
+        {/* Order Buttons */}
+        <motion.div
+          initial={{ opacity: 0, y: 14 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.95, duration: 0.6 }}
+          className="w-full"
+        >
+          <OrderButtons variant="hero" />
         </motion.div>
       </div>
     </section>
