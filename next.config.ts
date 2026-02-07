@@ -11,6 +11,10 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "xmenu.com.br",
       },
+      {
+        protocol: "https",
+        hostname: "instagram.fsdu12-1.fna.fbcdn.net",
+      },
     ],
   },
 };

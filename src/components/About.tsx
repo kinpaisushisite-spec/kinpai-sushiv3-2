@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import Section from "./Section";
 
 export default function About() {
@@ -21,6 +22,12 @@ export default function About() {
             Ambientes intimistas, atendimento elegante e um cardapio que valoriza
             os sabores essenciais.
           </p>
+          <Link
+            href="/historia"
+            className="mt-8 inline-block px-8 py-3 bg-[#E7C36B] text-black font-semibold tracking-widest hover:bg-[#d4b05f] transition-colors duration-300 rounded"
+          >
+            CONHEÇA NOSSA HISTÓRIA
+          </Link>
         </div>
         <div className="relative h-[420px] w-full overflow-hidden rounded-3xl border border-white/10">
           <Image

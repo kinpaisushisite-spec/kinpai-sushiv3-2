@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import { FaInstagram, FaFacebook, FaGoogle, FaTripadvisor } from "react-icons/fa";
 
 export default function Footer() {
@@ -141,10 +142,22 @@ export default function Footer() {
           </div>
 
           {/* Credits */}
-          <div className="text-center">
-            <p className="text-stone-500 text-xs">
-              Desenvolvido com ❤️ para Kinpai Sushi
-            </p>
+          <div className="flex items-center justify-center gap-3">
+            <a
+              href="https://www.instagram.com/essencial_comunicacao/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 text-stone-500 hover:text-[#E7C36B] transition text-xs"
+            >
+              <span>Desenvolvido por Essencial Comunicação</span>
+              <Image
+                src="https://instagram.fsdu12-1.fna.fbcdn.net/v/t51.2885-19/437088937_1138320360631209_4762393528477383593_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby41MDAuYzIifQ&_nc_ht=instagram.fsdu12-1.fna.fbcdn.net&_nc_cat=109&_nc_oc=Q6cZ2QH_bHYXo5REUQTz5v8FMhpDgx4Atm959zG-Y77ApS8Q2bkNmCzTD_eOqz4nWQAl0poiVXLWvtMnaoMTCP1TlFjT&_nc_ohc=G6qDwNvaqioQ7kNvwEYehqs&_nc_gid=ZX1CNtFouWtNBv9WJGDvTw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afu3OSMNOzYxXZmOBJgDMY95ZrZJeukhIPW6wO8V1mviiw&oe=698D1AD8&_nc_sid=8b3546"
+                alt="Essencial Comunicação"
+                width={24}
+                height={24}
+                className="rounded-full"
+              />
+            </a>
           </div>
         </div>
       </div>
