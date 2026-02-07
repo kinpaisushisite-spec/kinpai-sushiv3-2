@@ -6,29 +6,31 @@ import Footer from "@/components/Footer";
 import HeroCarousel from "@/components/HeroCarousel";
 
 const galleryImages = [
+  // Pratos - seleção curada das melhores fotos
   { src: "/images/hero-sushi-premium.jpg", title: "Sushi Premium", category: "Pratos" },
-  { src: "/images/carousel-1-sushi-close.jpg", title: "Sushi de Perto", category: "Pratos" },
+  { src: "/images/carousel-1-sushi-close.jpg", title: "Delícias Japonesas", category: "Pratos" },
   { src: "/images/carousel-3-plating.jpg", title: "Arte no Prato", category: "Pratos" },
-  { src: "/images/hero.jpg", title: "Composição Especial", category: "Pratos" },
-  { src: "/images/menu-1.jpg", title: "Especialidades", category: "Pratos" },
+  { src: "/images/menu-1.jpg", title: "Especialidades da Casa", category: "Pratos" },
   { src: "/images/menu-2.jpg", title: "Menu Selecionado", category: "Pratos" },
-  { src: "/images/menu-3.jpg", title: "Delícias Japonesas", category: "Pratos" },
+  
+  // Equipe - foco em preparação e técnica
   { src: "/images/carousel-2-chef-hands.jpg", title: "Mãos do Chef", category: "Equipe" },
   { src: "/images/chef-authority.jpg", title: "Chef em Ação", category: "Equipe" },
   { src: "/images/chef/chef (1).jpeg", title: "Nosso Chef", category: "Equipe" },
-  { src: "/images/chef/chef (2).jpeg", title: "Preparo Artesanal", category: "Equipe" },
+  { src: "/images/chef/chef (2).jpeg", title: "Mestre Sushiman", category: "Equipe" },
   { src: "/images/chef/chef (3).jpeg", title: "Técnica Japonesa", category: "Equipe" },
   { src: "/images/gallery-1.jpg", title: "Nossa Equipe", category: "Equipe" },
-  { src: "/images/gallery-2.jpg", title: "Trabalho em Equipe", category: "Equipe" },
+  
+  // Ambiente
   { src: "/images/about.jpg", title: "Ambiente Sofisticado", category: "Ambiente" },
 ];
 
 const carouselImages = [
-  "/images/hero-sushi-premium.jpg",
-  "/images/carousel-1-sushi-close.jpg",
+  "/images/chef/chef (1).jpeg",
   "/images/carousel-2-chef-hands.jpg",
-  "/images/carousel-3-plating.jpg",
-  "/images/gallery-1.jpg",
+  "/images/hero-sushi-premium.jpg",
+  "/images/chef-authority.jpg",
+  "/images/carousel-1-sushi-close.jpg",
   "/images/about.jpg",
 ];
 

@@ -3,10 +3,10 @@ import HeroCarousel from "./HeroCarousel";
 import Link from "next/link";
 
 const galleryImages = [
-  "/images/gallery-1.jpg",
-  "/images/gallery-2.jpg",
+  "/images/chef/chef (1).jpeg",
+  "/images/carousel-2-chef-hands.jpg",
+  "/images/hero-sushi-premium.jpg",
   "/images/about.jpg",
-  "/images/menu-1.jpg",
 ];
 
 export default function Gallery() {
