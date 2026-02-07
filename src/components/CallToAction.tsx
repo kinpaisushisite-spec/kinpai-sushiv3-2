@@ -13,14 +13,14 @@ export default function CallToAction() {
           Pronto para saborear?
         </span>
         <h2 className="font-display mt-6 text-2xl tracking-[0.2em] text-white sm:text-3xl md:text-4xl">
-          Faça seu pedido agora
+          Escolha sua plataforma
         </h2>
         <p className="mt-6 text-base text-stone-300 sm:text-lg">
-          Escolha a plataforma de sua preferência e receba o melhor da culinária japonesa
+          Receba o melhor da culinária japonesa no conforto da sua casa
         </p>
         
-        <div className="mt-12">
-          <OrderButtons variant="section" showTitle={false} />
+        <div className="mt-12 flex justify-center">
+          <OrderButtons variant="section" />
         </div>
       </div>
     </section>
