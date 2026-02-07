@@ -82,6 +82,17 @@ export default function OrderButtons({ variant = "section" }: OrderButtonsProps)
                   </svg>
                   <span>xMenu</span>
                 </a>
+
+                <a
+                  href="/pedinosite"
+                  className="group flex items-center justify-center gap-3 rounded-lg bg-gradient-to-r from-stone-700 to-stone-800 px-6 py-4 text-base font-semibold text-white transition-all hover:scale-105 hover:from-stone-600 hover:to-stone-700 hover:shadow-lg hover:shadow-stone-700/40"
+                  onClick={() => setIsOpen(false)}
+                >
+                  <svg className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15H9v-2h2v2zm0-4H9V7h2v6zm4 4h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+                  </svg>
+                  <span>Pedir pelo Site</span>
+                </a>
               </div>
 
               <button

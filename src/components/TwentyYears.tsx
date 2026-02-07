@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import OrderButtons from "./OrderButtons";
 
 export default function TwentyYears() {
   const items = [
@@ -54,6 +55,11 @@ export default function TwentyYears() {
                   <p className="text-stone-400 text-xs">{item.description}</p>
                 </div>
               ))}
+            </div>
+
+            {/* Order Buttons */}
+            <div className="mb-4">
+              <OrderButtons variant="section" />
             </div>
 
             {/* CTA Button */}

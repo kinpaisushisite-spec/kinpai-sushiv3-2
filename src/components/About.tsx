@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import Section from "./Section";
+import OrderButtons from "./OrderButtons";
 
 export default function About() {
   return (
@@ -22,12 +23,15 @@ export default function About() {
             Ambientes intimistas, atendimento elegante e um cardapio que valoriza
             os sabores essenciais.
           </p>
-          <Link
-            href="/historia"
-            className="mt-8 inline-block px-8 py-3 bg-[#E7C36B] text-black font-semibold tracking-widest hover:bg-[#d4b05f] transition-colors duration-300 rounded"
-          >
-            CONHEÇA NOSSA HISTÓRIA
-          </Link>
+          <div className="mt-8 flex flex-col sm:flex-row gap-4 items-start">
+            <Link
+              href="/historia"
+              className="inline-block px-8 py-3 bg-[#E7C36B] text-black font-semibold tracking-widest hover:bg-[#d4b05f] transition-colors duration-300 rounded"
+            >
+              CONHEÇA NOSSA HISTÓRIA
+            </Link>
+            <OrderButtons variant="section" />
+          </div>
         </div>
         <div className="relative h-[420px] w-full overflow-hidden rounded-3xl border border-white/10">
           <Image

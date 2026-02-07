@@ -1,5 +1,6 @@
 import Section from "./Section";
 import MenuGrid from "./MenuGrid";
+import OrderButtons from "./OrderButtons";
 import menuData from "@/data/menu.json";
 
 const menuItems = menuData.slice(0, 6);
@@ -17,12 +18,7 @@ export default function Menu() {
               Destaques da casa
             </h2>
           </div>
-          <a
-            href="/pedinosite"
-            className="text-xs uppercase tracking-[0.3em] text-[#E7C36B] transition hover:text-[#f3d77f]"
-          >
-            Fazer pedido
-          </a>
+          <OrderButtons variant="section" />
         </div>
         <div className="mt-12">
           <MenuGrid items={menuItems} />
